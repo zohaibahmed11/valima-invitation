@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf4e9">
+<meta name="description" content="An illustrated palace invitation to the Valima of Zohaib and Zahra, and Shoaib and Laiba. January 5, 2027 in Karachi.">
+<title>Valima Reception · The Ahmed Family</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="invite.js" defer></script>
+</head>
+<body>
+<header class="mast" id="top"><div class="mast-inner">
+<a href="#top" class="brand"><i aria-hidden="true">A</i><span>The Ahmed Family</span></a>
+<nav aria-label="Invitation navigation"><a href="#invitation"><span class="nav-prefix">Reception </span>details</a><a href="valima-film.mp4" class="watch" data-film><span aria-hidden="true">▷</span> Watch film</a></nav>
+</div></header>
+<main>
+<section class="spread" aria-label="Interactive palace invitation">
+  <div class="art-column">
+    <div class="gallery" data-scene="0" aria-label="Illustrated scenes" role="region">
+      <div class="art palace"></div><div class="art parchment"></div><div class="art garden"></div>
+      <div class="doors" aria-hidden="true"><div class="leaf left"></div><div class="leaf right"></div></div>
+      <div class="light" aria-hidden="true"></div>
+      <div id="inscription" class="inscription" aria-hidden="true"></div>
+      <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button id="touch-gate" aria-label="Open the palace gates" hidden></button>
+      <div class="plate-caption"><span class="view-name">The palace gardens</span><span class="plate-number">I / VI</span></div>
+    </div>
+  </div>
+  <div class="letter">
+    <div class="ornament" aria-hidden="true"><span></span>❦<span></span></div>
+    <div class="letter-copy" aria-live="polite" aria-atomic="true">
+      <p class="overline" id="kicker">A wedding invitation</p>
+      <h1 id="title">Valima <em>Reception</em></h1>
+      <p id="message">Mr. &amp; Mrs. Zulfiqar Ahmed invite you to celebrate the marriages of their beloved sons, Zohaib and Shoaib.</p>
+    </div>
+    <div class="dateline"><time datetime="2027-01-05">05 January 2027</time><b aria-hidden="true">✧</b>Karachi, Pakistan</div>
+    <a class="button primary" href="#invitation" id="next">Open invitation <span aria-hidden="true">→</span></a>
+    <div class="scene-nav" hidden><button id="back" aria-label="Previous scene">←</button><div class="markers" aria-label="Choose a scene"></div><button id="forward" aria-label="Next scene">→</button></div>
+  </div>
+</section>
+<article class="invitation" id="invitation" tabindex="-1">
+  <div class="ceremony">
+    <div class="ornament" aria-hidden="true"><span></span>❦<span></span></div>
+    <p class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h2>Mr. &amp; Mrs. Zulfiqar Ahmed</h2>
+    <p class="intro">Request the pleasure of your company at the joint Valima reception of their beloved sons</p>
+    <div class="couples">
+      <section><h3>Zohaib Ahmed</h3><em>with</em><h3>Zahra Dinda Shalihah</h3><p>Daughter of M. Isnaini Hamid</p></section>
+      <i class="divide" aria-hidden="true">✧</i>
+      <section><h3>Shoaib Ahmed</h3><em>with</em><h3>Laiba Furqan</h3><p>Daughter of Furqan Ahmed</p></section>
+    </div>
+    <div class="event"><p class="overline"><time datetime="2027-01-05">Tuesday, 05 January 2027</time></p><h2>Amber Banquet</h2><address>Plot D-13, Block J, North Nazimabad<br>Sakhi Hassan, Karachi</address>
+      <dl><div><dt>Gathering</dt><dd>9:00 PM</dd></div><div><dt>Dinner</dt><dd>10:00 PM</dd></div></dl>
+      <div class="actions"><a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=Amber+Banquet+Plot+D-13+Block+J+North+Nazimabad+Sakhi+Hassan+Karachi" target="_blank" rel="noopener">Get directions ↗</a><a href="valima.ics" download class="button outline">Save the date ↓</a></div>
+    </div>
+    <footer><p class="overline">Awaiting to welcome you</p><p>Mr. &amp; Mrs. Zulfiqar Ahmed<br>Mr. Gulzaib Ahmed &amp; all family members</p></footer>
+  </div>
+</article>
+</main>
+<footer class="end"><a href="#top">Back to the palace ↑</a><a href="valima-film.mp4" download="Ahmed-Family-Valima.mp4">Download the film ↓</a></footer>
+<dialog id="film-dialog" aria-labelledby="film-title"><div class="film-bar"><h2 id="film-title">The Valima Film</h2><button id="close-film" aria-label="Close film">×</button></div><video controls playsinline preload="none" poster="palace.webp" src="valima-film.mp4" aria-label="The Ahmed family’s animated Valima invitation"></video><a class="film-download" href="valima-film.mp4" download="Ahmed-Family-Valima.mp4">Download MP4 ↓</a></dialog>
+</body></html>

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ahmed Family//Valima Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:valima-20270105-amber-banquet@ahmed-invitation
+DTSTAMP:20261208T000000Z
+DTSTART:20270105T160000Z
+SUMMARY:Ahmed Family Valima Reception
+LOCATION:Amber Banquet\, Plot D-13\, Block J\, North Nazimabad\, Karachi
+DESCRIPTION:Gathering at 9:00 PM and dinner at 10:00 PM (Karachi time).
+END:VEVENT
+END:VCALENDAR
